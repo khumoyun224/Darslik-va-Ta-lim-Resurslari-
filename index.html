@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darslik va Ta'lim Resurslari Markazi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">📘 Ta'lim Markazi</div>
+      <ul class="nav-links">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#subjects">Fanlar</a></li>
+        <li><a href="#progress">Progress</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Darslik va Ta'lim Resurslari Markazi</h1>
+    <p>Turli fanlar bo‘yicha video darslar va darslik materiallari</p>
+    <a href="#subjects" class="btn">Boshlash</a>
+  </section>
+
+  <!-- Subjects Section -->
+  <section id="subjects" class="subjects">
+    <h2>📚 Fanlar bo‘yicha resurslar</h2>
+    <div class="subject-grid">
+      <div class="card" onclick="showResource('matematika')">📐 Matematika</div>
+      <div class="card" onclick="showResource('fizika')">⚡ Fizika</div>
+      <div class="card" onclick="showResource('ingliz')">📝 Ingliz tili</div>
+      <div class="card" onclick="showResource('kimyo')">🧪 Kimyo</div>
+      <div class="card" onclick="showResource('biologiya')">🧬 Biologiya</div>
+      <div class="card" onclick="showResource('tarix')">📜 Tarix</div>
+      <div class="card" onclick="showResource('geografiya')">🌍 Geografiya</div>
+      <div class="card" onclick="showResource('informatika')">💻 Informatika</div>
+    </div>
+
+    <!-- Resurslar joyi -->
+    <div id="resource-box" class="resource-box"></div>
+  </section>
+
+  <!-- Progress Tracking -->
+  <section id="progress" class="progress-section">
+    <h2>📈 O‘qish progressi</h2>
+    <div class="progress-container">
+      <label>Matematika</label>
+      <div class="progress-bar"><div class="progress" id="math-progress"></div></div>
+      <label>Fizika</label>
+      <div class="progress-bar"><div class="progress" id="physics-progress"></div></div>
+      <label>Ingliz tili</label>
+      <div class="progress-bar"><div class="progress" id="english-progress"></div></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>📞 Aloqa</h2>
+    <p>Email: <a href="mailto:info@talim.uz">info@talim.uz</a></p>
+    <p>Telefon: +998 90 123 45 67</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Darslik va Ta'lim Resurslari Markazi. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
